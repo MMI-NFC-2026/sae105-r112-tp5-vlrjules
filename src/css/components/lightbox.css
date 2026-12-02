@@ -5,3 +5,14 @@
 img[data-full-img] {
   cursor: pointer;
 }
+
+#lightbox {
+}
+#lightbox[open] {
+  animation: zoom 600ms;
+}
+@keyframes zoom {
+  from {
+    transform: scale(0.1);
+  }
+}
