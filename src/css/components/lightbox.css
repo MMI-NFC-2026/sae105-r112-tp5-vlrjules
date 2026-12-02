@@ -14,3 +14,12 @@ img[data-full-img] {
     transform: scale(0.1);
   }
 }
+
+dialog#lightbox::backdrop {
+  animation: fondu 3s;
+}
+@keyframes fondu {
+  from {
+    opacity: 0;
+  }
+}
