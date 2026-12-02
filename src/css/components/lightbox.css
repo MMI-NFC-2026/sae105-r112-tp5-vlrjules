@@ -5,7 +5,8 @@
 img[data-full-img] {
   cursor: pointer;
 }
-
+#lightbox {
+}
 #lightbox[open] {
   animation: zoom 600ms;
 }
@@ -22,4 +23,7 @@ dialog#lightbox::backdrop {
   from {
     opacity: 0;
   }
+}
+
+#lightbox img {
 }
