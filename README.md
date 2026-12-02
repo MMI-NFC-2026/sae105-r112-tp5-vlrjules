@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : Verleyen
+- prénom : Jules
+- URL Netlify : https://gilded-semifreddo-03e4d1.netlify.app/
 
 # Travail
 
