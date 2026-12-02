@@ -6,8 +6,6 @@ img[data-full-img] {
   cursor: pointer;
 }
 
-#lightbox {
-}
 #lightbox[open] {
   animation: zoom 600ms;
 }
